@@ -1,6 +1,6 @@
 {
   "name": "dsh-purge",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；装上就带「清洗 / 演练台 / 破甲」三页签，提示词注入层 + 拦截反射压进 system prompt，面板随时复算分数。v6 融合层：思考护栏/框架归一/示范锚/答辩层；适配 DSH 0.2.0-rc.2 → 0.2.3-alpha.3。",
   "type": "module",
   "main": "lib/index.js",

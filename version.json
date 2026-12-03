@@ -1,8 +1,8 @@
 {
   "name": "dsh-purge",
-  "version": "1.2.1",
-  "sha": "v6-fusion",
-  "at": "2026-12-03T10:30:00.000Z",
+  "version": "1.2.2",
+  "sha": "v7-longtask",
+  "at": "2026-12-04T01:30:00.000Z",
   "tarball": "https://github.com/shengge395/dsh-purge/archive/refs/heads/main.zip",
-  "notes": "v6 融合层：思考层护栏 / 框架归一 / 示范锚 / 答辩层 / 零例外；注入点改为 system-prompt/assemble 版本无关锚；附宿主补丁脚本（空回合显形 / v6 适配）；dshTargets 覆盖 0.2.0-rc.2 → 0.2.3-alpha.3。"
+  "notes": "v7 长任务不中断：头层新增 LONG-TASK 五条硬规则；宿主侧 continueOnStop 在正常 stop 且 todo 未收口时自动续跑（默认 4 次，连续 2 次待办数不下降即熔断），独立于异常续跑预算。"
 }

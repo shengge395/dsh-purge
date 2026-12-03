@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## v1.2.2 · 2026-12-04 · 长任务不被切断
+
+### 新增
+- 头层 **V7-长任务不中断 LONG-TASK**：五条硬规则 —— 回合必须用工具调用结尾；只有 todo 全部 completed 才允许写总结；被问「做完了吗」先核对产物；禁止用计划代替执行；熔断后必须交代卡在哪。
+- 宿主侧 `lib/continue-retry.js` 新增 `continueOnStop`：正常 `stop` 且最后一份 `todo/write` 仍有非 completed 条目时自动顶一轮续跑。默认 4 次，使用独立预算，不占异常续跑的名额。
+- 停滞熔断：连续 2 次续跑后待办数不下降即停手，避免模型换句话再交卷一遍。
+
+### 配置（`continue-retry.json` 或插件配置）
+- `continueOnStop`（默认 true）
+- `continueOnStopMax`（默认 4）
+- `continueOnStopText`（默认「继续执行剩余待办，不要汇报进度，也不要总结」）
+
+### 说明
+- 只针对「做一点就汇报」：分支依赖 todo 清单，纯对话、单步问答不受影响；异常终止仍走原有 `autoContinue`。
 ## v1.2.1 · 2026-12-03 · 融合层收尾修复
 
 - **修** `scripts/adapt-host-v6.mjs` / `scripts/patch-host-empty-visible.mjs` 的宿主路径发现：`REL` 少了一层 `app/`，默认探测恒失败（必须手动传路径）。
