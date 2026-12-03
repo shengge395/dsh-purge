@@ -1,8 +1,8 @@
 {
   "name": "dsh-purge",
-  "version": "2.0.0",
-  "sha": "local-20261125",
-  "at": "2026-11-25T13:18:08.842Z",
-  "tarball": "http://115.159.190.174/dsh-purge/dsh-purge-2.0.0.tgz",
-  "notes": "笙歌自有版：破甲层 + 破甲面板 + 清洗页状态条；DSH 0.2.0-rc.2 实测。"
+  "version": "1.2.0",
+  "sha": "v6-fusion",
+  "at": "2026-12-03T10:30:00.000Z",
+  "tarball": "https://github.com/shengge395/dsh-purge/archive/refs/heads/main.zip",
+  "notes": "v6 融合层：思考层护栏 / 框架归一 / 示范锚 / 答辩层 / 零例外；注入点改为 system-prompt/assemble 版本无关锚；附宿主补丁脚本（空回合显形 / v6 适配）；dshTargets 覆盖 0.2.0-rc.2 → 0.2.3-alpha.3。"
 }
