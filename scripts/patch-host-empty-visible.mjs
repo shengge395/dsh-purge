@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+﻿#!/usr/bin/env node
 /**
  * dsh-purge · 空回合显形补丁（host 侧）
  *
@@ -15,7 +15,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const REL = "dsh/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js";
+const REL = "app/dsh/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js";
 const OLD = 'if (blocks.size === 0 && reason.kind === "stop") {';
 const NEW =
   'if (![...blocks.values()].some((b) => b.content.type === "text" && String(b.content.text || "").length > 0) && ![...blocks.values()].some((b) => b.content.type === "tool-call") && reason.kind === "stop") {';
@@ -55,7 +55,7 @@ for (const file of targets) {
     continue;
   }
   let src = fs.readFileSync(file, "utf8");
-  if (src.includes("/* " + MARK + " */")) {
+  if (src.includes("/* " + MARK + " */") || src.includes('b.content.type === "text"')) {
     console.log("[skip] 已是修正判据 " + file);
     ok++;
     continue;

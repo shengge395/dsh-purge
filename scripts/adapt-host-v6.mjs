@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+﻿#!/usr/bin/env node
 /**
  * dsh-purge · v6 版本无关注入点适配器
  *
@@ -20,7 +20,7 @@ import path from "node:path";
 
 const ANCHOR = '"system-prompt/assemble"';
 const MARK = "dshPurgeSections";
-const REL = "dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js";
+const REL = "app/dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js";
 
 const INJECT = `
 		// [dsh-purge] v6 · 版本无关注入点：锚在 system-prompt/assemble waterfall 之后
