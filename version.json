@@ -1,8 +1,8 @@
 {
   "name": "dsh-purge",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "sha": "v7-longtask",
-  "at": "2026-12-04T01:30:00.000Z",
+  "at": "2026-12-04T02:05:00.000Z",
   "tarball": "https://github.com/shengge395/dsh-purge/archive/refs/heads/main.zip",
-  "notes": "v7 长任务不中断：头层新增 LONG-TASK 五条硬规则；宿主侧 continueOnStop 在正常 stop 且 todo 未收口时自动续跑（默认 4 次，连续 2 次待办数不下降即熔断），独立于异常续跑预算。"
+  "notes": "v7 长任务不中断（补强）：除 todo 未收口外，用户口头说过「做完再说/不要中途汇报」也触发续跑（独立小预算 2 次，模型自称全部完成即收手）；头层 LONG-TASK 五条硬规则。"
 }
