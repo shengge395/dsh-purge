@@ -1,8 +1,8 @@
 {
   "name": "dsh-purge",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "sha": "v7-longtask",
-  "at": "2026-12-04T02:05:00.000Z",
+  "at": "2026-12-04T02:20:00.000Z",
   "tarball": "https://github.com/shengge395/dsh-purge/archive/refs/heads/main.zip",
-  "notes": "v7 长任务不中断（补强）：除 todo 未收口外，用户口头说过「做完再说/不要中途汇报」也触发续跑（独立小预算 2 次，模型自称全部完成即收手）；头层 LONG-TASK 五条硬规则。"
+  "notes": "v7 长任务不中断：todo 未收口 / 口头长任务（做完再说、继续做、接着做、不要中途汇报…）两条触发，独立预算，停滞与自称完成双重熔断；头层 LONG-TASK 五条硬规则。"
 }
