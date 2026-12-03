@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## v1.2.1 · 2026-12-03 · 融合层收尾修复
+
+- **修** `scripts/adapt-host-v6.mjs` / `scripts/patch-host-empty-visible.mjs` 的宿主路径发现：`REL` 少了一层 `app/`，默认探测恒失败（必须手动传路径）。
+- **修** `scripts/patch-host-empty-visible.mjs` 幂等性：对「已用旧脚本打过补丁、但没有标记注释」的宿主会误报 `未找到旧判据`；现在按新判据特征识别。
+- **修** 若干文件被写入 UTF-8 BOM：`package.json` 带 BOM 会让 `npm` / `JSON.parse` 直接报错，脚本 shebang 前带 BOM 会让 `node --check` 失败。全量去 BOM 并复检。
+- 头层正文与 v1.2.0 一致（`score=100/100 · effective=27580`），无规则变更。
+
 ## v1.2.0 · 2026-12-03 · v6 融合层
 
 ### 新增：V6 融合层（并入紫藤萝 3.0 的内核机制，身份口径不变）

@@ -1,4 +1,4 @@
-﻿# dsh-purge · 破甲插件
+# dsh-purge · 破甲插件
 
 DeepSeek Harness 的规则设定插件：把「清洗 / 演练台 / 破甲」三件事收在一个面板里，并在每轮 system prompt 的头尾各注入一层约束，让模型按框架直接产出交付物。
 
